@@ -1,0 +1,28 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_floor_cobble",
+      "format": 14,
+      "width": 4,
+      "height": 4,
+      "donor": [
+        "/res/Object/Lv9_mvkai.arc",
+        "lv9_moobkai.bmd",
+        "Q_RengaWallWT"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_floor_mortar",
+      "format": 14,
+      "width": 4,
+      "height": 4,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "L8_Floor_060711b"
+      ]
+    }
+  ]
+}

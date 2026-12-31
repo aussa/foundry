@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_counter_wood",
+      "format": 14,
+      "width": 4,
+      "height": 4,
+      "donor": [
+        "/res/Stage/R_SP109/R03_00.arc",
+        "model.bmd",
+        "H_wood"
+      ]
+    }
+  ]
+}

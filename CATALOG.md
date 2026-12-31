@@ -1,0 +1,433 @@
+# Asset Catalog
+
+Net-new props and environment models for J3D/GX mods. Excludes assets already present in the base game's Object archives (crates, barrels, pots, chests, pumpkins, bottles, soup bowls, fish, torches, lanterns, chandeliers, beds, wagons, canoes, gravestones, owl statues, push blocks, switches, waterwheels, hanging chains, warp pads, ice blocks, cobwebs, beehives, signs, fences, doors, swords/shields/bows/keys/gems: see `tp-props.csv`).
+
+Size tiers: `tiny` (<25 cm), `small` (25-80 cm), `medium` (80-250 cm), `large` (>250 cm).
+
+## `food/`: Food & Drink (`tiny` / `small`)
+- [x] `apple`: red apple with stem and leaf
+- [x] `banana`: curved ripe banana
+- [x] `banana_bunch`: cluster of 4-5 bananas
+- [x] `pear`: green/yellow pear
+- [ ] `orange`: citrus fruit
+- [ ] `peach`: peach
+- [ ] `grapes`: hanging grape cluster
+- [ ] `melon`: whole melon / watermelon
+- [ ] `melon_slice`: cut melon wedge
+- [ ] `carrot`: tapered carrot with leafy top
+- [ ] `potato`: rustic potato
+- [ ] `onion`: bulb onion
+- [ ] `garlic`: garlic bulb / braid
+- [ ] `cabbage`: leafy cabbage head
+- [ ] `turnip`: white/purple turnip
+- [ ] `corn_cob`: husked ear of corn
+- [ ] `tomato`: ripe red tomato
+- [ ] `berry_bowl`: small bowl filled with berries
+- [ ] `egg_basket`: woven basket of eggs
+- [ ] `mushroom_red`: spotted red toadstool
+- [ ] `mushroom_brown`: edible forest mushroom
+- [ ] `bread_loaf`: rustic scored sourdough loaf
+- [ ] `bread_baguette`: long crusty loaf
+- [ ] `bread_slice`: cut bread slice
+- [ ] `cheese_wheel`: whole wax-rind cheese wheel
+- [ ] `cheese_wedge`: cut cheese wedge
+- [ ] `butter_block`: wrapped/carved butter block
+- [ ] `flour_bag`: small tied flour sack
+- [ ] `meat_haunch`: roasted bone-in meat leg
+- [ ] `roast_poultry`: roasted whole chicken/fowl
+- [ ] `steak_raw`: raw cut of meat
+- [ ] `meat_skewer`: grilled meat & veg skewer
+- [ ] `sausage_link`: tied sausage links
+- [ ] `jerky_strip`: dried meat strip
+- [ ] `pie`: lattice-crust pie in tin
+- [ ] `cake`: layered celebration cake
+- [ ] `honey_jar`: corked honey pot
+- [ ] `milk_jug`: ceramic milk pitcher
+- [ ] `wine_bottle`: tall dark glass bottle
+- [ ] `ale_mug`: wooden/pewter tankard
+- [ ] `goblet`: ornate metal chalice
+
+## `kitchen/`: Tavern & Kitchenware (`tiny` / `small` / `medium`)
+- [ ] `plate_wood`: rustic wooden plate
+- [ ] `plate_ceramic`: glazed dinner plate
+- [ ] `cup_clay`: simple clay tumbler
+- [ ] `pitcher`: tall pouring jug
+- [ ] `teapot`: kettle/teapot with spout and handle
+- [ ] `cauldron`: heavy iron cooking cauldron
+- [ ] `cooking_pot`: copper/iron pot with lid
+- [ ] `frying_pan`: cast-iron skillet
+- [ ] `cutting_board`: worn wooden chopping board
+- [ ] `rolling_pin`: wooden baker's pin
+- [ ] `whisk`: wire/wood kitchen whisk
+- [ ] `flour_sieve`: round wooden mesh sifter
+- [ ] `ladle`: long-handled soup ladle
+- [ ] `knife_kitchen`: cleaver / chef knife
+- [ ] `spoon_wood`: carved wooden spoon
+- [ ] `fork_iron`: two-prong iron fork
+- [ ] `mortar_pestle`: stone grinding bowl & pestle
+- [ ] `spice_jar`: small stoppered apothecary jar
+- [ ] `spice_rack`: wall-mounted wooden spice shelf
+- [ ] `dish_rack`: wooden drying rack with plates
+- [ ] `tray_serving`: wooden/brass serving tray
+- [ ] `keg_tap`: tabletop ale keg with spigot
+- [ ] `wine_barrel_stand`: wooden cradle for horizontal keg
+- [ ] `butter_churn`: tall wooden plunger churn
+- [ ] `stove_hearth`: cast-iron or brick kitchen stove
+- [ ] `spit_roast`: wooden/iron roasting spit frame
+
+## `props/`: Decor, Containers & Batched Clutter (`small` / `medium`)
+- [x] `vase`: ornate ceramic amphora with gold trim & handles
+- [ ] `vase_tall`: slender floor vase
+- [ ] `urn`: lidded stone/bronze funerary urn
+- [ ] `chest_small`: small wooden lockbox
+- [ ] `sack_grain`: tied burlap flour/grain sack
+- [ ] `sack_open`: open sack showing grain/produce
+- [x] `basket_wicker`: woven market basket
+- [ ] `basket_laundry`: wide oval basket
+- [ ] `firewood_basket`: woven basket filled with split logs
+- [ ] `bucket_wood`: iron-banded wooden bucket with handle
+- [ ] `rope_coil`: coiled hemp rope
+- [ ] `chain_coil`: coiled iron chain
+- [ ] `broom`: straw sweeping broom
+- [ ] `mop`: cloth-head mop
+- [ ] `washbasin`: wooden/copper wash tub
+- [ ] `chamber_pot`: ceramic bedside pot
+- [ ] `soap_bar`: rustic soap cake
+- [ ] `towel_folded`: neatly folded linen towel stack
+- [ ] `comb_brush`: wooden hairbrush/comb
+- [ ] `umbrella_parasol`: cloth sun/rain parasol
+- [ ] `mirror_wall`: framed wall mirror
+- [ ] `painting_frame`: ornate rectangular wall painting
+- [ ] `framed_map`: wall-mounted framed world map
+- [ ] `tapestry`: hanging woven wall banner
+- [ ] `rug_woven`: fringed floor rug
+- [ ] `carpet_runner`: long hallway runner
+- [ ] `curtain_drape`: tied-back window curtain
+- [ ] `pillow`: stuffed fabric cushion
+- [ ] `blanket_folded`: folded wool blanket stack
+- [ ] `clock_wall`: wooden pendulum clock
+- [ ] `hourglass`: brass-framed sandglass
+- [ ] `globe`: wooden-stand cartographer's globe
+- [ ] `telescope`: brass spyglass on stand
+- [ ] `scale_balance`: merchant's brass balance scale
+- [ ] `bell_hand`: brass handbell
+- [ ] `birdcage`: hanging wrought-iron cage
+- [ ] `book_row`: batched shelf row of 8-12 books
+- [ ] `bottle_cluster`: batched group of 4-6 bottles
+- [ ] `crate_stack`: batched stack of 3-4 crates
+- [ ] `barrel_stack`: batched cluster of 3 barrels
+- [ ] `produce_display`: batched market crate of mixed fruit/veg
+
+## `furniture/`: Interior Furniture (`medium` / `large`)
+- [ ] `chair_arm`: cushioned wooden armchair
+- [ ] `chair_throne`: ornate castle throne
+- [ ] `rocking_chair`: curved-runner wooden rocker
+- [ ] `stool_round`: three-legged tavern stool
+- [ ] `bar_stool`: tall tavern counter stool
+- [ ] `footstool`: low upholstered/wooden footrest
+- [ ] `bench_wood`: long wooden bench
+- [ ] `table_round`: round tavern table
+- [ ] `table_banquet`: long castle banquet table
+- [ ] `table_side`: small bedside nightstand
+- [ ] `vanity_table`: dressing table with drawers
+- [ ] `desk_writing`: scholar's writing desk
+- [x] `counter_shop`: merchant's display counter
+- [ ] `counter_bar`: tavern bar counter
+- [ ] `shelf_wall`: wall-mounted wooden shelf
+- [ ] `bookshelf`: tall wooden bookcase
+- [ ] `cabinet`: closed wooden cupboard
+- [ ] `wine_cabinet`: slatted wooden wine cupboard
+- [ ] `wardrobe`: tall double-door armoire
+- [ ] `dresser`: chest of drawers
+- [ ] `bed_double`: canopy/ornate castle bed
+- [ ] `bunk_bed`: barracks bunk bed
+- [ ] `crib_cradle`: wooden rocking baby cradle
+- [ ] `mirror_standing`: full-length floor mirror
+- [ ] `fireplace_mantel`: carved stone/wood hearth surround
+- [ ] `weapon_rack`: standing sword/spear rack
+- [ ] `armor_stand`: wooden mannequin stand
+- [ ] `lectern`: reading podium
+- [ ] `altar`: carved stone temple altar
+- [ ] `pew`: temple/chapel wooden pew
+- [ ] `display_case`: glass-top shop showcase
+- [ ] `coat_rack`: standing wooden coat tree
+- [ ] `screen_divider`: folding wooden room divider
+
+## `lighting/`: Fire & Light Sources (`tiny` / `small` / `medium`)
+- [ ] `candle_stub`: melted wax candle
+- [ ] `candle_holder`: brass single-candle holder
+- [x] `candelabra`: multi-arm table candelabra
+- [ ] `candelabra_floor`: tall standing floor candelabra
+- [ ] `oil_lamp_table`: small brass/clay tabletop oil lamp
+- [ ] `lantern_hang`: hanging chain lantern
+- [ ] `lantern_paper`: festive paper street lantern
+- [ ] `lantern_post`: streetlamp post
+- [x] `torch_wall`: iron wall sconce torch
+- [ ] `brazier_bowl`: tripod iron fire brazier
+- [ ] `brazier_hanging`: chain-suspended iron fire bowl
+- [ ] `glow_mushroom_lamp`: bioluminescent mushroom sconce
+- [ ] `chandelier_wood`: wagon-wheel tavern chandelier
+- [ ] `fireplace_grate`: iron log grate & pokers
+- [ ] `campfire`: ring of stones with stacked logs
+
+## `study/`: Books, Paper & Alchemy (`tiny` / `small`)
+- [ ] `book_open`: open book on table
+- [ ] `book_stack`: neat stack of 3-5 books
+- [ ] `scroll_rolled`: tied parchment scroll
+- [ ] `scroll_open`: unrolled map/scroll
+- [ ] `parchment_stack`: loose stacked paper sheets
+- [ ] `inkwell_quill`: ink bottle with feather quill
+- [ ] `letter_sealed`: wax-sealed envelope
+- [ ] `note_pinned`: pinned parchment notice
+- [ ] `astrolabe`: brass astronomical rings
+- [ ] `compass_dividers`: brass drafting calipers
+- [ ] `magnifying_glass`: brass-rimmed lens
+- [ ] `easel_painting`: standing artist's easel with canvas
+- [ ] `paint_palette`: wooden thumb-hole palette & brushes
+- [ ] `potion_round`: round glass potion flask
+- [ ] `potion_tall`: slender vial with cork
+- [ ] `test_tube_rack`: wooden rack of glass vials
+- [ ] `alembic`: glass/copper alchemy still
+- [ ] `rune_tablet`: engraved stone tablet
+
+## `shop/`: Commerce, Guilds & Recreation (`tiny` / `small` / `medium`)
+- [ ] `cloth_bolt`: rolled fabric bolt for tailor shops
+- [ ] `cloth_stack`: stacked folded textiles
+- [ ] `mannequin_tailor`: padded torso dress form
+- [ ] `laundry_line`: strung rope with hanging garments
+- [ ] `potion_rack`: multi-tier apothecary bottle display
+- [ ] `wine_rack`: slatted wooden bottle storage rack
+- [ ] `coin_pouch`: tied leather money bag
+- [ ] `cashbox`: iron-banded merchant lockbox
+- [ ] `chalkboard_sign`: A-frame wooden sidewalk menu board
+- [ ] `chess_board`: carved board with game pieces
+- [ ] `dice_set`: scattered bone/wood six-sided dice
+- [ ] `playing_cards`: stacked/fanned card deck
+- [ ] `dartboard`: straw/wood tavern target with darts
+- [ ] `trophy_mount`: wall-mounted stag/boar head plaque
+- [ ] `pelt_rug`: flat bear/wolf fur floor rug
+
+## `workshop/`: Forge, Carpentry & Tools (`tiny` / `small` / `medium`)
+- [ ] `anvil`: heavy blacksmith anvil on stump
+- [ ] `forge_bellows`: leather/wood air bellows
+- [ ] `grindstone`: foot-pedal sharpening wheel
+- [ ] `quench_trough`: water-filled iron cooling trough
+- [ ] `kiln`: domed brick pottery kiln
+- [ ] `potter_wheel`: foot-spun clay throwing wheel
+- [ ] `spinning_wheel`: wooden yarn spinning wheel
+- [ ] `loom`: standing wooden weaving loom
+- [ ] `tanning_rack`: stretched hide on wooden frame
+- [ ] `hammer`: blacksmith/carpenter hammer
+- [ ] `mallet_wood`: carpenter's wooden mallet
+- [ ] `chisel`: wood/stone carving chisel
+- [ ] `wood_plane`: wooden smoothing plane
+- [ ] `tongs`: blacksmith iron tongs
+- [ ] `saw_hand`: wooden-handle hand saw
+- [ ] `axe_wood`: woodcutter's felling axe
+- [ ] `pickaxe`: mining pickaxe
+- [ ] `shovel`: iron-blade digging spade
+- [ ] `pitchfork`: farm hay fork
+- [ ] `rake`: garden rake
+- [ ] `hoe`: farming hoe
+- [ ] `scythe`: curved grain scythe
+- [ ] `workbench`: carpenter's heavy bench with vise
+- [ ] `sawhorse`: wooden cutting trestle
+- [ ] `ingot_stack`: stacked iron/gold metal bars
+- [ ] `plank_stack`: stacked cut timber boards
+- [ ] `nail_box`: small open crate of iron nails
+- [ ] `toolbox`: open wooden carpenter's caddy
+
+## `architecture/`: Modular Building & Level Kit (`medium` / `large`)
+- [ ] `wall_stone`: modular stone wall segment
+- [x] `wall_wood`: timber-framed plaster wall segment
+- [ ] `wall_damaged`: crumbled/breached wall section
+- [x] `floor_tile_stone`: modular flagstone floor slab
+- [ ] `floor_plank_wood`: wooden floorboards section
+- [ ] `beam_wood`: structural ceiling/support timber
+- [ ] `beam_bracket`: carved wooden corbel / corner brace
+- [ ] `railing_wood`: porch/staircase wooden balustrade
+- [ ] `railing_stone`: castle/bridge carved stone parapet
+- [ ] `balcony`: projecting stone or wood balcony
+- [ ] `roof_tile_section`: sloped shingled/tiled roof piece
+- [ ] `window_frame_arched`: stone arched castle window
+- [ ] `grate_floor`: iron sewer/drainage floor grate
+- [ ] `grate_wall`: barred iron ventilation/sewer grate
+- [ ] `gutter_spout`: stone gargoyle or metal roof waterspout
+- [ ] `trim_molding`: decorative stone/wood wall trim strip
+
+## `mines/`: Industrial, Mechanical & Mining (`small` / `medium` / `large`)
+- [ ] `minecart`: iron/wood ore cart
+- [ ] `minecart_full`: ore cart filled with rocks/crystals
+- [ ] `rail_straight`: wooden-tie iron mine track
+- [ ] `rail_curve`: curved mine track segment
+- [ ] `rail_bumper`: end-of-track wooden stopper
+- [ ] `support_beam_mine`: heavy timber tunnel shoring frame
+- [ ] `gear_small`: toothed iron/brass cogwheel
+- [ ] `gear_large`: massive temple/mill gear wheel
+- [ ] `pulley_block`: hanging rope-and-wheel hoist
+- [ ] `winch_crank`: hand-cranked cable/chain drum
+- [ ] `crane_wood`: swiveling dock/quarry timber crane
+- [ ] `pipe_straight`: riveted metal steam/water pipe
+- [ ] `pipe_elbow`: 90-degree metal pipe joint
+- [ ] `valve_wheel`: spoked iron pipe valve
+- [ ] `smelter_furnace`: stone/brick ore smelting furnace
+- [ ] `ore_chute`: wooden/iron angled ore slide
+
+## `magic/`: Arcane, Shrines & Fantasy Props (`small` / `medium` / `large`)
+- [ ] `shrine_small`: roadside stone offering shrine
+- [ ] `gossip_stone`: eye-carved standing monolith
+- [ ] `mirror_puzzle`: rotatable framed light-reflecting mirror
+- [ ] `floating_platform`: carved runic levitating stone slab
+- [ ] `magic_circle`: flat alpha-card arcane floor seal
+- [ ] `offering_bowl`: ornate pedestal bowl for fruit/incense
+- [ ] `incense_burner`: hanging or standing perforated censer
+- [ ] `crystal_ball`: glass orb on brass/wood claw stand
+- [ ] `summoning_pillar`: tall runic obelisk with glowing inlay
+- [ ] `barrier_post`: glowing/runic ward boundary pylon
+
+## `town/`: Street & Market Props (`medium` / `large`)
+- [ ] `market_stall`: wooden canopy merchant stall
+- [ ] `awning`: striped cloth shop awning
+- [ ] `cart_hand`: two-wheeled pushcart
+- [ ] `wagon_wheel`: spoked wooden wheel
+- [ ] `fountain`: tiered carved stone fountain
+- [ ] `water_pump`: cast-iron street hand pump
+- [ ] `statue_plaza`: tall hero/knight plaza monument
+- [ ] `sign_hanging`: wrought-iron hanging shop sign
+- [ ] `notice_board`: roofed town bulletin board
+- [ ] `flagpole`: tall standing town flagpole
+- [ ] `hitching_ring`: wall-mounted iron horse ring
+- [ ] `cobblestone_curb`: modular raised street curb
+- [ ] `flower_pot_street`: large stone street planter
+- [ ] `sewer_entrance`: arched brick/stone culvert opening
+- [ ] `ladder_wood`: climbable wooden ladder
+- [ ] `planter_box`: wooden/stone window flower box
+- [ ] `mailbox`: village postbox
+- [ ] `stocks`: medieval wooden stocks
+- [ ] `bell_tower_bell`: large cast bronze bell
+
+## `farm/`: Rural & Ranch Props (`small` / `medium` / `large`)
+- [ ] `hay_bale`: tied rectangular hay bale
+- [ ] `haystack`: conical piled haystack
+- [ ] `trough_water`: wooden livestock trough
+- [ ] `wheelbarrow`: wooden single-wheel barrow
+- [ ] `plow_wood`: horse-drawn wooden field plow
+- [ ] `milk_can`: tall metal dairy can
+- [ ] `saddle`: leather riding saddle on rack
+- [ ] `horseshoe`: iron horseshoe
+- [ ] `feed_bag`: grain feed sack
+- [ ] `bird_nest`: woven twig nest
+- [ ] `compost_pile`: fenced organic compost heap
+- [ ] `scarecrow`: straw-stuffed field scarecrow
+- [ ] `chicken_coop`: small wooden coop
+- [ ] `doghouse`: rustic wooden kennel
+- [ ] `milking_stool`: low three-legged stool
+- [ ] `log_pile`: stacked firewood logs
+- [ ] `chopping_block`: tree stump with axe marks
+
+## `docks/`: Water, Fishing & Harbor (`small` / `medium` / `large`)
+- [ ] `dock_pier`: timber pier section with pilings
+- [ ] `gangplank`: slatted wooden boarding ramp
+- [ ] `mooring_post`: rope-wrapped dock bollard
+- [ ] `rope_cleat`: iron dock tie-down cleat
+- [ ] `anchor`: heavy iron ship anchor
+- [ ] `sail_rolled`: furled canvas sail on spar
+- [ ] `mast_broken`: splintered shipwreck mast
+- [ ] `fishing_net`: draped/hanging fishing net
+- [ ] `fish_barrel`: open barrel packed with fish
+- [ ] `fish_drying_rack`: wooden A-frame drying rack
+- [ ] `crab_trap`: wooden slatted lobster/crab pot
+- [ ] `life_ring`: rope-bound flotation ring
+- [ ] `ship_helm`: spoked wooden steering wheel
+
+## `camp/`: Travel & Wilderness (`small` / `medium`)
+- [ ] `tent_small`: A-frame canvas traveler tent
+- [ ] `tent_lean_to`: open-front timber/canvas shelter
+- [ ] `tent_pavilion`: large striped royal/knight tent
+- [ ] `bedroll`: rolled canvas sleeping mat
+- [ ] `backpack`: leather adventurer's pack
+- [ ] `canteen`: leather/wood water flask
+- [ ] `log_seat`: flat-topped felled log bench
+- [ ] `cooking_tripod`: iron tripod over campfire
+- [ ] `drying_rack_meat`: camp wooden meat/hide rack
+- [ ] `map_table_field`: folding wooden campaign table
+- [ ] `lantern_stake`: bent iron ground lantern hook
+- [ ] `sled_wood`: wooden snow runner sled
+- [ ] `hitching_post`: wooden horse tie rail
+- [ ] `milestone`: carved roadside distance stone
+
+## `dungeon/`: Temple, Ruin & Graveyard (`small` / `medium` / `large`)
+- [ ] `statue_knight`: armored stone guardian statue
+- [ ] `statue_goddess`: carved temple goddess statue
+- [ ] `pedestal`: carved stone item/key pedestal
+- [ ] `spike_trap`: iron floor spikes plate
+- [ ] `spike_wall`: spiked wooden/iron hazard wall
+- [ ] `saw_blade_trap`: slotted floor circular saw trap
+- [ ] `portcullis`: iron dungeon gate grate
+- [ ] `cage_hanging`: suspended iron prisoner cage
+- [ ] `shackle_wall`: wall-mounted iron wrist shackles
+- [ ] `brazier_unlit`: cold ash-filled stone brazier
+- [ ] `cracked_wall_bombable`: fractured masonry secret wall
+- [ ] `treasure_pile`: mound of gold coins & goblets
+- [ ] `sarcophagus`: carved stone coffin with lid
+- [ ] `cross_grave`: wooden/stone grave marker
+- [ ] `rubble_pile`: mound of broken masonry stones
+
+## `nature/`: Foliage & Terrain Props (`small` / `medium` / `large`)
+- [ ] `tree_palm`: curved desert/coastal palm tree
+- [ ] `tree_willow`: drooping weeping willow tree
+- [ ] `tree_stump`: cut tree stump with roots
+- [ ] `fallen_log`: mossy hollow fallen trunk
+- [ ] `root_gnarled`: protruding twisted tree root
+- [ ] `cactus_saguaro`: ribbed desert cactus
+- [ ] `bamboo_clump`: cluster of segmented bamboo stalks
+- [ ] `hedge_section`: trimmed castle garden hedge
+- [ ] `fern`: radial forest fern fronds
+- [ ] `reeds`: tall lakeside cattails/reeds
+- [ ] `lily_pad`: floating pond lily pad
+- [ ] `mushroom_giant`: oversized cave/forest mushroom
+- [ ] `coral_cluster`: branching underwater coral
+- [ ] `seaweed`: swaying aquatic kelp frond
+- [ ] `cliff_rock`: tall angular cliffside rock slab
+- [ ] `stalagmite`: cave floor mineral spire
+- [ ] `crystal_node`: mineable ore/crystal outcrop
+
+## `decals/`: Clutter, Debris & Ground Scatter (`tiny` / `small` / `medium`)
+- [ ] `pottery_shards`: broken clay pot pieces
+- [ ] `wood_splinters`: shattered crate/plank debris
+- [ ] `ash_pile`: burnt campfire remains
+- [ ] `straw_scatter`: flat/low-poly strewn hay patch
+- [ ] `leaf_pile`: mound of fallen autumn leaves
+- [ ] `snow_drift`: sculpted snowbank mound
+- [ ] `puddle`: glossy flat water puddle alpha card
+- [ ] `moss_patch`: draping/flat moss decal for stone
+- [ ] `crack_decal`: wall/floor masonry fracture card
+- [ ] `dirt_mound`: freshly dug soil pile
+
+## `gear/`: Decorative Weapons, Instruments & Clutter (`tiny` / `small`)
+- [ ] `dagger`: short steel belt dagger
+- [ ] `sword_great`: two-handed greatsword
+- [ ] `battleaxe`: double-bladed iron axe
+- [ ] `warhammer`: heavy iron warhammer
+- [ ] `mace`: flanged iron mace
+- [ ] `halberd`: long polearm axe-spear
+- [ ] `spear`: long wooden-shafted spear
+- [ ] `crossbow`: wooden-stock iron crossbow
+- [ ] `quiver`: leather arrow quiver
+- [ ] `buckler`: small round metal shield
+- [ ] `shield_kite`: heraldic knight kite shield
+- [ ] `breastplate`: steel torso cuirass
+- [ ] `helmet`: steel knight helm
+- [ ] `helmet_rack`: wooden stand holding 2-3 helms
+- [ ] `boots_leather`: pair of traveler's leather boots
+- [ ] `cloak_folded`: folded fabric travel cloak
+- [ ] `spyglass_hand`: collapsible brass telescope
+- [ ] `grappling_hook`: iron multi-prong rope hook
+- [ ] `lute`: wooden stringed lute
+- [ ] `harp`: ornate handheld harp
+- [ ] `flute_ocarina`: wooden flute / clay ocarina
+- [ ] `violin_fiddle`: wooden fiddle & bow
+- [ ] `drum`: leather-head hand drum
+- [ ] `horn`: curved hunting horn
+- [ ] `coin_pile`: scattered gold coins
+- [ ] `padlock`: heavy iron padlock

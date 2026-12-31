@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_basket_wicker",
+      "format": 14,
+      "width": 4,
+      "height": 4,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_WoodWall"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[submodule "tools/blender-cli"]
+	path = tools/blender-cli
+	url = https://github.com/renezander030/blender-cli.git
+[submodule "tools/distillery"]
+	path = tools/distillery
+	url = git@github.com:Linifadomra/distillery.git

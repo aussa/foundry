@@ -1,0 +1,40 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_pear_skin",
+      "format": 14,
+      "width": 4,
+      "height": 4,
+      "donor": [
+        "/res/Stage/D_MN05A/R50_00.arc",
+        "model.bmd",
+        "Q_Moss_LT"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_pear_stem",
+      "format": 14,
+      "width": 4,
+      "height": 4,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_pear_leaf",
+      "format": 14,
+      "width": 4,
+      "height": 4,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_Leaf"
+      ]
+    }
+  ]
+}
