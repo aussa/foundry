@@ -187,7 +187,6 @@ def iter_crar_textures(arc_path: Path):
                 if no + 4 > bs or ho + tc * 0x20 > bs:
                     break
                 nn = struct.unpack_from(e + "H", blk, no)[0]
-                seen = set()
                 for k in range(min(tc, nn)):
                     r = struct.unpack_from(e + "H", blk, no + 4 + k * 4 + 2)[0]
                     s = no + r
@@ -195,9 +194,6 @@ def iter_crar_textures(arc_path: Path):
                     if e_s < 0:
                         continue
                     tname = blk[s:e_s].decode("ascii", errors="ignore")
-                    if (member, tname) in seen:
-                        continue
-                    seen.add((member, tname))
                     h_at = ho + k * 0x20
                     hdr = blk[h_at : h_at + 0x20]
                     fmt, pal_fmt = hdr[0], hdr[9]
@@ -205,16 +201,17 @@ def iter_crar_textures(arc_path: Path):
                     pal_off = h_at + struct.unpack_from(e + "I", hdr, 12)[0]
                     d_off = h_at + struct.unpack_from(e + "I", hdr, 28)[0]
                     pal = blk[pal_off : pal_off + pal_cnt * 2] if (fmt in (8, 9) and pal_cnt > 0 and pal_off < bs) else b""
-                    yield member, tname, fmt, w, ht, blk[d_off:bs] if d_off < bs else b"", pal_fmt, pal
+                    yield member, tname, fmt, w, ht, blk[d_off:bs] if d_off < bs else b"", pal_fmt, pal, k
             pos += bs
 
 
-def extract_texture_rgba(arc_rel: str, member: str, tex_name: str, game_res: Path | None = None) -> np.ndarray:
+def extract_texture_rgba(arc_rel: str, member: str, tex_name: str, index: int | None = None, game_res: Path | None = None) -> np.ndarray:
     base = resolve_game_res(game_res)
     rel = arc_rel.lstrip("/")
     if rel.startswith("res/"):
         rel = rel[4:]
-    for m, tn, fmt, w, h, data, pal_fmt, pal in iter_crar_textures(base / rel):
-        if m == member and tn == tex_name:
+    for m, tn, fmt, w, h, data, pal_fmt, pal, k in iter_crar_textures(base / rel):
+        if m == member and tn == tex_name and index in (None, k):
             return decode_gx_rgba(fmt, w, h, data, pal_fmt, pal)
-    raise KeyError(f"Texture {tex_name} not found in {arc_rel}/{member}")
+    at = "" if index is None else f" at index {index}"
+    raise KeyError(f"Texture {tex_name} not found{at} in {arc_rel}/{member}")

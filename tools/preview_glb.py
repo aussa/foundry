@@ -21,8 +21,7 @@ def make_preview(glb_path: Path, recipe_path: Path, out_glb: Path, game_res: Pat
         name = img.get("name")
         if name not in recipe:
             continue
-        arc, member, tname = recipe[name]
-        rgba = extract_texture_rgba(arc, member, tname, game_res=game_res)
+        rgba = extract_texture_rgba(*recipe[name], game_res=game_res)
         buf = io.BytesIO()
         Image.fromarray(rgba, mode="RGBA").save(buf, format="PNG")
         png_bytes = buf.getvalue()

@@ -192,7 +192,7 @@ def _parse_cli():
     return args
 
 
-def _write_recipe(recipe_path: Path, materials: list[dict], donor_map: dict[str, list[str]]) -> None:
+def _write_recipe(recipe_path: Path, materials: list[dict], donor_map: dict[str, list[str | int]]) -> None:
     entries = []
     for idx, m in enumerate(materials):
         entry = {"index": idx, "name": m["name"], "format": 14, "width": 4, "height": 4}
@@ -206,7 +206,7 @@ def build_asset(
     out_dir: Path,
     name: str,
     materials: list[dict],
-    donor_map: dict[str, list[str]],
+    donor_map: dict[str, list[str | int]],
     size_units: int,
     geometry_code: str,
     ground: bool = True,
