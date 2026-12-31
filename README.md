@@ -47,6 +47,7 @@ Reference props:
 - `tools/blender-cli`, `tools/distillery`: git submodules for headless Blender modeling and J3D/GX conversion.
 - `tools/find_texture.py`: queries `texture-index.csv` by category, color, surface, pattern, tag, or tileability. Use `--sheet` to render a local contact sheet in `.local_preview/`.
 - `tools/preview_glb.py`: builds a local textured GLB in `.local_preview/` (gitignored) from `<name>.glb` and `<name>.tex.json`.
+- `tools/check_donors.py`: checks that each donor in the `.tex.json` files (all, or the ones given) has pixels in the local game files and names only one texture.
 
 ## Building and Previewing
 

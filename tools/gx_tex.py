@@ -140,7 +140,18 @@ def decode_gx_rgba(fmt: int, w: int, h: int, data: bytes, pal_fmt: int = 0, pal:
     return np.zeros((h, w, 4), dtype=np.uint8)
 
 
-def iter_crar_textures(arc_path: Path):
+GX_BLOCKS = {
+    0: (8, 8, 32), 1: (8, 4, 32), 2: (8, 4, 32), 3: (4, 4, 32), 4: (4, 4, 32),
+    5: (4, 4, 32), 6: (4, 4, 64), 8: (8, 8, 32), 9: (8, 4, 32), 14: (8, 8, 32),
+}
+
+
+def _first_level_size(fmt: int, w: int, h: int) -> int:
+    bw, bh, size = GX_BLOCKS.get(fmt, (1, 1, 0))
+    return ((w + bw - 1) // bw) * ((h + bh - 1) // bh) * size
+
+
+def iter_crar_files(arc_path: Path):
     b = arc_path.read_bytes()
     if len(b) < 64 or b[:4] != b"CRAR":
         return
@@ -160,13 +171,15 @@ def iter_crar_textures(arc_path: Path):
         if end < 0:
             continue
         member = b[noff:end].decode("ascii", errors="ignore")
-        if not member.endswith((".bmd", ".bdl")):
-            continue
         mpos = start + struct.unpack_from("<I", b, at + 8)[0]
         msize = struct.unpack_from("<I", b, at + 12)[0]
-        if mpos + msize > len(b) or msize < 0x20:
+        yield member, b[mpos : mpos + msize] if mpos + msize <= len(b) else b""
+
+
+def iter_crar_textures(arc_path: Path):
+    for member, bmd in iter_crar_files(arc_path):
+        if not member.lower().endswith((".bmd", ".bdl")) or len(bmd) < 0x20:
             continue
-        bmd = b[mpos : mpos + msize]
         if bmd[:4] not in (b"J3D2", b"2D3J"):
             continue
         e = "<" if bmd[:4] == b"2D3J" else ">"
@@ -201,17 +214,25 @@ def iter_crar_textures(arc_path: Path):
                     pal_off = h_at + struct.unpack_from(e + "I", hdr, 12)[0]
                     d_off = h_at + struct.unpack_from(e + "I", hdr, 28)[0]
                     pal = blk[pal_off : pal_off + pal_cnt * 2] if (fmt in (8, 9) and pal_cnt > 0 and pal_off < bs) else b""
-                    yield member, tname, fmt, w, ht, blk[d_off:bs] if d_off < bs else b"", pal_fmt, pal, k
+                    data_at = ho + tc * 0x20
+                    has_pixels = d_off >= data_at and 0 < _first_level_size(fmt, w, ht) <= bs - d_off
+                    if fmt in (8, 9):
+                        has_pixels = has_pixels and pal_off >= data_at and 0 < pal_cnt * 2 <= bs - pal_off
+                    yield member, tname, fmt, w, ht, blk[d_off:bs] if d_off < bs else b"", pal_fmt, pal, k, has_pixels
             pos += bs
 
 
-def extract_texture_rgba(arc_rel: str, member: str, tex_name: str, index: int | None = None, game_res: Path | None = None) -> np.ndarray:
+def resolve_arc(arc_rel: str, game_res: Path | None = None) -> Path:
     base = resolve_game_res(game_res)
     rel = arc_rel.lstrip("/")
     if rel.startswith("res/"):
         rel = rel[4:]
-    for m, tn, fmt, w, h, data, pal_fmt, pal, k in iter_crar_textures(base / rel):
-        if m == member and tn == tex_name and index in (None, k):
+    return base / rel
+
+
+def extract_texture_rgba(arc_rel: str, member: str, tex_name: str, index: int | None = None, game_res: Path | None = None) -> np.ndarray:
+    for m, tn, fmt, w, h, data, pal_fmt, pal, k, _ in iter_crar_textures(resolve_arc(arc_rel, game_res)):
+        if m.lower() == member.lower() and tn == tex_name and index in (None, k):
             return decode_gx_rgba(fmt, w, h, data, pal_fmt, pal)
     at = "" if index is None else f" at index {index}"
     raise KeyError(f"Texture {tex_name} not found{at} in {arc_rel}/{member}")
