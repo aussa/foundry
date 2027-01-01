@@ -1,0 +1,102 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_mcf_wood",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_mcf_iron",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "Lv8_LBallSW_060715a"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_mcf_ore",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "L8_Floor_060711b"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "tp_mcf_amber",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    },
+    {
+      "index": 4,
+      "name": "tp_mcf_cyan",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    },
+    {
+      "index": 5,
+      "name": "tp_mcf_gold",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/P_PCNDL.arc",
+        "p_pcndl.bmd",
+        "P_gold"
+      ]
+    },
+    {
+      "index": 6,
+      "name": "tp_mcf_ameth",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    }
+  ]
+}

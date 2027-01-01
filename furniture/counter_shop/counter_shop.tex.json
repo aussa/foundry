@@ -3,9 +3,11 @@
     {
       "index": 0,
       "name": "tp_counter_wood",
-      "format": 14,
+      "format": 6,
       "width": 4,
       "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
       "donor": [
         "/res/Stage/R_SP109/R03_00.arc",
         "model.bmd",

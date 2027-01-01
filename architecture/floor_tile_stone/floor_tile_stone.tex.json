@@ -3,9 +3,11 @@
     {
       "index": 0,
       "name": "tp_floor_cobble",
-      "format": 14,
+      "format": 6,
       "width": 4,
       "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
       "donor": [
         "/res/Object/Lv9_mvkai.arc",
         "lv9_moobkai.bmd",
@@ -15,9 +17,11 @@
     {
       "index": 1,
       "name": "tp_floor_mortar",
-      "format": 14,
+      "format": 6,
       "width": 4,
       "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
       "donor": [
         "/res/Stage/D_MN08/R00_00.arc",
         "model.bmd",

@@ -1,0 +1,60 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_pack_leather",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_pack_dark",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_pack_brass",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/P_PCNDL.arc",
+        "p_pcndl.bmd",
+        "P_gold"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "tp_pack_roll",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    }
+  ]
+}

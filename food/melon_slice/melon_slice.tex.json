@@ -1,0 +1,46 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_mslice_rind",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN05A/R50_00.arc",
+        "model.bmd",
+        "Q_Moss_LT"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_mslice_flesh",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/Npc_ks.arc",
+        "saru_bara.bmd",
+        "saru_bara"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_mslice_seed",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "L8_Floor_060711b"
+      ]
+    }
+  ]
+}

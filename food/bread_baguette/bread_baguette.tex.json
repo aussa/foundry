@@ -1,0 +1,18 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_baguette_crust",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/SnowSoup.arc",
+        "y3rdsoup.bmd",
+        "W_3rdSoup"
+      ]
+    }
+  ]
+}

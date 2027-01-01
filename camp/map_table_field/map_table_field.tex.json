@@ -1,0 +1,74 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_mtab_top",
+      "format": 5,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP107/R02_00.arc",
+        "model.bmd",
+        "Z_Wood"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_mtab_leg",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_mtab_map",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "tp_mtab_brass",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/P_PCNDL.arc",
+        "p_pcndl.bmd",
+        "P_gold"
+      ]
+    },
+    {
+      "index": 4,
+      "name": "tp_mtab_iron",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "Lv8_LBallSW_060715a"
+      ]
+    }
+  ]
+}

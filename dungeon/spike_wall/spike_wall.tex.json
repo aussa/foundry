@@ -1,0 +1,46 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_spkw_wood",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_spkw_iron",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "Lv8_LBallSW_060715a"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_spkw_spike",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "Lv8_LBallSW_060715a"
+      ]
+    }
+  ]
+}

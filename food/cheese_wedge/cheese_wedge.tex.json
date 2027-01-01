@@ -1,0 +1,32 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_cheese_inner",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/SnowSoup.arc",
+        "y2ndsoup.bmd",
+        "W_2ndSoup"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_cheese_rind",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/SnowSoup.arc",
+        "y3rdsoup.bmd",
+        "W_3rdSoup"
+      ]
+    }
+  ]
+}

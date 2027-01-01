@@ -1,0 +1,16 @@
+{
+  "wood_dark":      ["/res/Stage/R_SP01/R04_00.arc", "model.bmd", "H_wood03"],
+  "wood_plank":     ["/res/Stage/R_SP107/R02_00.arc", "model.bmd", "Z_Wood"],
+  "iron_forged":    ["/res/Stage/D_MN08/R00_00.arc", "model.bmd", "Lv8_LBallSW_060715a"],
+  "stone_dark":     ["/res/Stage/D_MN08/R00_00.arc", "model.bmd", "L8_Floor_060711b"],
+  "gold_ornate":    ["/res/Object/P_PCNDL.arc", "p_pcndl.bmd", "P_gold"],
+  "gold_band":      ["/res/Object/K_drock00.arc", "k_droprock01.bmd", "E_lv7fuchi_gold"],
+  "crust_golden":   ["/res/Object/SnowSoup.arc", "y3rdsoup.bmd", "W_3rdSoup"],
+  "cheese_yellow":  ["/res/Object/SnowSoup.arc", "y2ndsoup.bmd", "W_2ndSoup"],
+  "ceramic_cream":  ["/res/Stage/R_SP01/R01_00.arc", "model.bmd", "H_tuti_wall"],
+  "glass_smooth":   ["/res/Stage/R_SP01/R01_00.arc", "model.bmd", "H_tuti_wall"],
+  "foliage_green":  ["/res/Stage/R_SP01/R04_00.arc", "model.bmd", "H_Leaf"],
+  "moss_green":     ["/res/Stage/D_MN05A/R50_00.arc", "model.bmd", "Q_Moss_LT"],
+  "berry_red":      ["/res/Object/Npc_ks.arc", "saru_bara.bmd", "saru_bara"],
+  "wicker_woven":   ["/res/Object/@bg0023.arc", "model0.bmd", "F_maro_nuno02"]
+}

@@ -1,0 +1,46 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_corn_kernels",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/SnowSoup.arc",
+        "y2ndsoup.bmd",
+        "W_2ndSoup"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_corn_husk",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN05A/R50_00.arc",
+        "model.bmd",
+        "Q_Moss_LT"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_corn_core",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/SnowSoup.arc",
+        "y3rdsoup.bmd",
+        "W_3rdSoup"
+      ]
+    }
+  ]
+}

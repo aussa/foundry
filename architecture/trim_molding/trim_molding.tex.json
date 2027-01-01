@@ -1,0 +1,32 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_trim_stone",
+      "format": 4,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "L8_Floor_060711b"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_trim_light",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "L8_Floor_060711b"
+      ]
+    }
+  ]
+}

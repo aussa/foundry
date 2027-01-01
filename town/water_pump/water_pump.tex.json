@@ -1,0 +1,46 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_wpmp_stone",
+      "format": 4,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "L8_Floor_060711b"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_wpmp_iron",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "Lv8_LBallSW_060715a"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_wpmp_wood",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP107/R02_00.arc",
+        "model.bmd",
+        "Z_Wood"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_gmsh_stem",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_gmsh_cap",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    }
+  ]
+}

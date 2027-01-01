@@ -1,0 +1,60 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_lute_body",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP107/R02_00.arc",
+        "model.bmd",
+        "Z_Wood"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_lute_neck",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_lute_hole",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "tp_lute_str",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/P_PCNDL.arc",
+        "p_pcndl.bmd",
+        "P_gold"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_cabbage_heart",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN05A/R50_00.arc",
+        "model.bmd",
+        "Q_Moss_LT"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_cabbage_leaf",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN05A/R50_00.arc",
+        "model.bmd",
+        "Q_Moss_LT"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_wcab_frame",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_wcab_slat",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP107/R02_00.arc",
+        "model.bmd",
+        "Z_Wood"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_wcab_glass",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN05A/R50_00.arc",
+        "model.bmd",
+        "Q_Moss_LT"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "tp_wcab_label",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    },
+    {
+      "index": 4,
+      "name": "tp_wcab_cork",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    },
+    {
+      "index": 5,
+      "name": "tp_wcab_wine",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    }
+  ]
+}

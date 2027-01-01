@@ -1,0 +1,46 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_bamb_stalk",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_Leaf"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_bamb_node",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP107/R02_00.arc",
+        "model.bmd",
+        "Z_Wood"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_bamb_leaf",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_Leaf"
+      ]
+    }
+  ]
+}

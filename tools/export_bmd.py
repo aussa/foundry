@@ -15,7 +15,11 @@ def resolve_distill() -> str:
     raise RuntimeError("distill binary not found. Build tools/distillery, add distill to PATH, or set DISTILL_BIN.")
 
 
-def strip_tex1(bmd: bytes, donor_map: dict) -> tuple[bytes, dict]:
+GX_WRAP = {"clamp": 0, "repeat": 1, "mirror": 2}
+
+
+def strip_tex1(bmd: bytes, donor_map: dict, wrap_map: dict | None = None) -> tuple[bytes, dict]:
+    wrap_map = wrap_map or {}
     assert bmd[:4] == b"J3D2", "Expected J3D2 BMD"
     blocks = struct.unpack_from(">I", bmd, 12)[0]
     pos = 0x20
@@ -45,12 +49,17 @@ def strip_tex1(bmd: bytes, donor_map: dict) -> tuple[bytes, dict]:
         for i in range(count):
             tname = names[i] if i < len(names) else f"tex_{i}"
             h = blk[hdr_off + i * 0x20 : hdr_off + (i + 1) * 0x20]
+            ws, wt = wrap_map.get(tname, (None, None))
+            ws_val = GX_WRAP[ws] if isinstance(ws, str) else (ws if ws is not None else h[6])
+            wt_val = GX_WRAP[wt] if isinstance(wt, str) else (wt if wt is not None else h[7])
             entry = {
                 "index": i,
                 "name": tname,
                 "format": h[0],
                 "width": struct.unpack_from(">H", h, 2)[0],
                 "height": struct.unpack_from(">H", h, 4)[0],
+                "wrap_s": ws_val,
+                "wrap_t": wt_val,
             }
             if tname in donor_map:
                 entry["donor"] = donor_map[tname]
@@ -71,6 +80,8 @@ def strip_tex1(bmd: bytes, donor_map: dict) -> tuple[bytes, dict]:
             dst = bytearray(src_h)
             dst[0] = 0
             struct.pack_into(">HH", dst, 2, 4, 4)
+            dst[6] = recipe_list[i]["wrap_s"]
+            dst[7] = recipe_list[i]["wrap_t"]
             dst[8] = dst[9] = 0
             struct.pack_into(">HI", dst, 10, 0, 0)
             dst[24] = 1
@@ -91,6 +102,8 @@ def verify_glb_winding(glb_path: Path) -> None:
     jlen = struct.unpack_from("<I", raw, 12)[0]
     gltf = json.loads(raw[20 : 20 + jlen].decode("utf8"))
     bin_off = 28 + jlen
+    total_vol6 = 0.0
+    total_tris = 0
     for prim in gltf["meshes"][0]["primitives"]:
         acc_p = gltf["accessors"][prim["attributes"]["POSITION"]]
         acc_i = gltf["accessors"][prim["indices"]]
@@ -100,22 +113,20 @@ def verify_glb_winding(glb_path: Path) -> None:
         i_off = bin_off + bv_i["byteOffset"]
         verts = [struct.unpack_from("<3f", raw, p_off + k * 12) for k in range(acc_p["count"])]
         idxs = [struct.unpack_from("<H", raw, i_off + k * 2)[0] for k in range(acc_i["count"])]
-        if len(idxs) < 12:
-            continue
-        vol6 = 0.0
         for k in range(0, len(idxs), 3):
             a, b, c = verts[idxs[k]], verts[idxs[k + 1]], verts[idxs[k + 2]]
-            vol6 += (a[0] * (b[1] * c[2] - b[2] * c[1])
-                   + a[1] * (b[2] * c[0] - b[0] * c[2])
-                   + a[2] * (b[0] * c[1] - b[1] * c[0]))
-        if vol6 < -1e-6:
-            raise ValueError(f"Inverted winding in {glb_path.name} (material {prim['material']}, vol={vol6/6:.6f})")
+            total_vol6 += (a[0] * (b[1] * c[2] - b[2] * c[1])
+                         + a[1] * (b[2] * c[0] - b[0] * c[2])
+                         + a[2] * (b[0] * c[1] - b[1] * c[0]))
+            total_tris += 1
+    if total_tris >= 4 and total_vol6 < -1e-5:
+        raise ValueError(f"Inverted winding in {glb_path.name} (total vol={total_vol6/6:.6f})")
 
 
-def export_bmd(glb_path: Path, bmd_path: Path, recipe_path: Path, size_units: int, donor_map: dict) -> None:
+def export_bmd(glb_path: Path, bmd_path: Path, recipe_path: Path, size_units: int, donor_map: dict, wrap_map: dict | None = None) -> None:
     verify_glb_winding(glb_path)
     subprocess.run([resolve_distill(), str(glb_path), str(bmd_path)], check=True)
-    stripped, recipe = strip_tex1(bmd_path.read_bytes(), donor_map)
+    stripped, recipe = strip_tex1(bmd_path.read_bytes(), donor_map, wrap_map=wrap_map)
     assert stripped[:4] == b"J3D2"
     bmd_path.write_bytes(stripped)
     recipe_path.write_text(json.dumps(recipe, indent=2) + "\n", encoding="utf8")

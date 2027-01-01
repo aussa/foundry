@@ -1,0 +1,32 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_ebasket_wicker",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/@bg0023.arc",
+        "model0.bmd",
+        "F_maro_nuno02"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_ebasket_egg",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_astro_brass",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/K_drock00.arc",
+        "k_droprock01.bmd",
+        "E_lv7fuchi_gold"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_astro_gold",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/P_PCNDL.arc",
+        "p_pcndl.bmd",
+        "P_gold"
+      ]
+    }
+  ]
+}

@@ -3,9 +3,11 @@
     {
       "index": 0,
       "name": "tp_banana_peel",
-      "format": 14,
+      "format": 6,
       "width": 4,
       "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
       "donor": [
         "/res/Object/P_PCNDL.arc",
         "p_pcndl.bmd",
@@ -15,9 +17,11 @@
     {
       "index": 1,
       "name": "tp_banana_stem",
-      "format": 14,
+      "format": 6,
       "width": 4,
       "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
       "donor": [
         "/res/Stage/D_MN05/R07_00.arc",
         "model.bmd",
@@ -27,9 +31,11 @@
     {
       "index": 2,
       "name": "tp_banana_tip",
-      "format": 14,
+      "format": 6,
       "width": 4,
       "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
       "donor": [
         "/res/Stage/R_SP109/R03_00.arc",
         "model.bmd",

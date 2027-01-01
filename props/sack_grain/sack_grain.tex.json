@@ -1,0 +1,32 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_sgrain_burlap",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 2,
+      "wrap_t": 2,
+      "donor": [
+        "/res/Stage/R_SP01/R01_00.arc",
+        "model.bmd",
+        "H_tuti_wall"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_sgrain_rope",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    }
+  ]
+}

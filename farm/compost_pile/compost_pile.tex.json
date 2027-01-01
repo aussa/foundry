@@ -1,0 +1,74 @@
+{
+  "textures": [
+    {
+      "index": 0,
+      "name": "tp_compost_soil",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "L8_Floor_060711b"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "tp_compost_mulch",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/D_MN08/R00_00.arc",
+        "model.bmd",
+        "L8_Floor_060711b"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "tp_compost_straw",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Object/@bg0023.arc",
+        "model0.bmd",
+        "F_maro_nuno02"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "tp_compost_leaf",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_Leaf"
+      ]
+    },
+    {
+      "index": 4,
+      "name": "tp_compost_wood",
+      "format": 6,
+      "width": 4,
+      "height": 4,
+      "wrap_s": 1,
+      "wrap_t": 1,
+      "donor": [
+        "/res/Stage/R_SP01/R04_00.arc",
+        "model.bmd",
+        "H_wood03"
+      ]
+    }
+  ]
+}
